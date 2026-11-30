@@ -1,0 +1,2 @@
+# fototeca
+Instalación FOTOTECA
